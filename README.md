@@ -151,3 +151,4 @@ DataNova AI is architected to deploy as a **single Render Web Service** using th
 
 This project is submitted by the intern for **THIRANX Data Science Internship Task 01**.
 All retail transaction records, customer names, and contact identifiers are synthetic and generated purely for educational and analytical demonstration.
+live website url:https://datanova-ai-3dnf.onrender.com/profiling
